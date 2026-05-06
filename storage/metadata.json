@@ -1,0 +1,11 @@
+{
+  "total": 8,
+  "nodes": [
+    "node_1",
+    "node_2",
+    "node_3",
+    "node_4"
+  ],
+  "spam_count": 4,
+  "normal_count": 4
+}
